@@ -39,4 +39,3 @@ Looking for an internship / co-op of about 8 months, from about Jun 2027.
 - 💼 LinkedIn: [โปรไฟล์ LinkedIn](https://www.linkedin.com/in/%E0%B8%93%E0%B8%B1%E0%B8%90%E0%B8%9E%E0%B8%87%E0%B8%A8%E0%B9%8C-%E0%B8%88%E0%B8%B4%E0%B8%99%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2-894a9a455/)
 - ✉️ nutthapongchinapanya.work@gmail.com
 - 📞 094-946-7719
-- LINE: pluem_5017
